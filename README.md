@@ -5,14 +5,14 @@
 **Group Members:** Harvey Pajo, John Cedrick Ignacio, Andrew Mandaguit, Nathalie Napoles, Angelo Esponilla
 
 ## Project Overview
-NTC Bulacan is a Flutter-based mobile application that simulates a student enrollment system for National Teachers College - Bulacan. It features a polished, modern UI, robust form validation, seamless navigation, and secure data passing between screens.
+NTC Bulacan is a Flutter-based mobile application that simulates a student enrollment system for National Teachers College - Bulacan. It features a clean Sky Blue and Dark Blue UI, strict form validation, seamless navigation, and secure data passing between screens. It also includes a satisfying animated Green Check on the success screen.
 
 ## Features Implemented
-1. **Elegant UI/UX:** Custom ThemeData, gradient backgrounds, and rounded Card layouts.
-2. **Form Validation:** Uses `GlobalKey<FormState>` and `TextFormField` validators to ensure no empty fields are submitted.
+1. **Elegant UI/UX:** Custom ThemeData (Sky Blue background, Dark Blue accents), gradient buttons, and NTC Logo.
+2. **Strict Form Validation:** Uses `GlobalKey<FormState>`, `TextFormField`, and `FilteringTextInputFormatter.digitsOnly` to ensure valid data entry.
 3. **Named Routes & Navigation:** Uses `Navigator.pushNamed` for routing and `Navigator.pop` for backward navigation.
 4. **Route Arguments:** Passes the student's name to the Dashboard and the course details to the Confirmation screen.
-5. **Advanced Layouts:** Uses `Stack` and `Positioned` to create floating "NEW" badges on course cards.
+5. **Advanced Layouts & Animations:** Uses `Stack` and `Positioned` for floating "NEW" badges, and `AnimatedScale` for the Live Green Check animation.
 
 ## Group Contributions
 *   **Harvey Pajo (Lead):** Global Theme, `main.dart` setup, UI Design, Code Integration.
@@ -25,6 +25,3 @@ NTC Bulacan is a Flutter-based mobile application that simulates a student enrol
 1. Clone this repository.
 2. Run `flutter pub get`.
 3. Run `flutter run -d chrome` (or your preferred emulator).
-
-## Reflection
-This project taught us how to connect multiple screens, validate user input, and create a cohesive, professional-looking application. It serves as a functional prototype for a real-world university enrollment system like NTC Bulacan.
